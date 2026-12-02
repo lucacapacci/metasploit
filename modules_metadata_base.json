@@ -25465,7 +25465,7 @@
     "autofilter_ports": [],
     "autofilter_services": [],
     "targets": null,
-    "mod_time": "2026-10-23 16:02:33 +0000",
+    "mod_time": "2026-11-12 13:15:03 +0000",
     "path": "/modules/auxiliary/gather/kerberoast.rb",
     "is_install_path": true,
     "ref_name": "gather/kerberoast",
@@ -184254,7 +184254,7 @@
     "targets": [
       "Default"
     ],
-    "mod_time": "2025-09-15 11:19:49 +0000",
+    "mod_time": "2026-11-28 12:15:24 +0000",
     "path": "/modules/exploits/windows/http/commvault_rce_cve_2025_57790_cve_2025_57791.rb",
     "is_install_path": true,
     "ref_name": "windows/http/commvault_rce_cve_2025_57790_cve_2025_57791",
